@@ -46,6 +46,7 @@ Users can add movies, mark them as watched/unwatched, search movies, filter movi
 - HTML
 - CSS
 
+
 ---
 
 ## 📂 Project Structure
